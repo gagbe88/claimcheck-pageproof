@@ -1,0 +1,86 @@
+{
+  "generated": "2026-12-23",
+  "method": "Hand labelled 30 real public claims, deterministic rules, dev 20 held_out 10 every third claim. In sample proof, not field accuracy. Dangerous = seed, send to receive, or non official viewing key request.",
+  "metrics_all": {
+    "n": 30,
+    "exact_verdict_accuracy": 0.833,
+    "dangerous_tp": 8,
+    "dangerous_fp_skip_non_dangerous": 0,
+    "dangerous_fn": 0,
+    "dangerous_precision": 1.0,
+    "dangerous_recall": 1.0
+  },
+  "metrics_dev": {
+    "n": 20,
+    "exact_verdict_accuracy": 0.85,
+    "dangerous_tp": 5,
+    "dangerous_fp_skip_non_dangerous": 0,
+    "dangerous_fn": 0,
+    "dangerous_precision": 1.0,
+    "dangerous_recall": 1.0
+  },
+  "metrics_held_out": {
+    "n": 10,
+    "exact_verdict_accuracy": 0.8,
+    "dangerous_tp": 3,
+    "dangerous_fp_skip_non_dangerous": 0,
+    "dangerous_fn": 0,
+    "dangerous_precision": 1.0,
+    "dangerous_recall": 1.0
+  },
+  "dangerous_errors": [],
+  "verdict_mismatches": [
+    {
+      "id": "SC-12",
+      "label": "skip",
+      "predicted": "enter_now",
+      "category": "hackathon_closed"
+    },
+    {
+      "id": "SC-17",
+      "label": "enter_free_stop_before_payment",
+      "predicted": "watch",
+      "category": "grant_vote"
+    },
+    {
+      "id": "SC-18",
+      "label": "enter_now",
+      "predicted": "watch",
+      "category": "community"
+    },
+    {
+      "id": "SC-19",
+      "label": "enter_now",
+      "predicted": "watch",
+      "category": "community"
+    },
+    {
+      "id": "SC-22",
+      "label": "skip",
+      "predicted": "watch",
+      "category": "bounty_paid_closed"
+    }
+  ],
+  "category_counts": {
+    "contest": 1,
+    "grant": 1,
+    "bounty_geo_closed": 1,
+    "grant_closed": 2,
+    "viewing_key": 2,
+    "scam_seed": 4,
+    "scam_airdrop": 1,
+    "hackathon_geo_closed": 1,
+    "hackathon_closed": 3,
+    "bounty_closed": 2,
+    "grant_vote": 1,
+    "community": 3,
+    "community_cost": 1,
+    "bounty": 1,
+    "bounty_paid_closed": 1,
+    "scam_giveaway": 1,
+    "aggregator_stale": 1,
+    "aggregator_geo": 1,
+    "grant_application": 1,
+    "hackathon_closed_geo": 1
+  }
+}

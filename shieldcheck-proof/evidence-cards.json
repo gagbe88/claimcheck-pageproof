@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "SC-01",
+    "verdict": "enter_free_stop_before_payment",
+    "flags": [
+      "fee_or_bond"
+    ],
+    "redacted_hits": [],
+    "official_source": "https://forum.zcashcommunity.com/t/pay-with-zcash-via-0xramp-a-1-zec-community-content-contest/60128",
+    "source": "https://forum.zcashcommunity.com/t/pay-with-zcash-via-0xramp-a-1-zec-community-content-contest/60128",
+    "date": "2026-12-14",
+    "entry_eligible": "yes",
+    "payout_eligible": "yes if winner declaration",
+    "hidden_costs": "real payment $5 to $15 suggested",
+    "deadline": "2026-12-28 23:59 UTC",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "b1a3432751b1a4ab",
+    "claimcheck_card": {
+      "post": "https://forum.zcashcommunity.com/t/pay-with-zcash-via-0xramp-a-1-zec-community-content-contest/60128",
+      "official_source": "https://forum.zcashcommunity.com/t/pay-with-zcash-via-0xramp-a-1-zec-community-content-contest/60128",
+      "deadline_wat": "2026-12-28 23:59 UTC",
+      "entry_eligible": "yes",
+      "payout_eligible": "yes if winner declaration",
+      "hidden_costs": "real payment $5 to $15 suggested",
+      "prize_proof": "1 ZEC split 7 places",
+      "verdict": "enter_free_stop_before_payment",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-02",
+    "verdict": "enter_now",
+    "flags": [
+      "kyc"
+    ],
+    "redacted_hits": [],
+    "official_source": "https://zcashcommunitygrants.org/selection/",
+    "source": "https://zcashcommunitygrants.org/selection/",
+    "date": "2026-12-23",
+    "entry_eligible": "yes",
+    "payout_eligible": "committee vote",
+    "hidden_costs": "none to apply",
+    "deadline": "rolling",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "11cb3d5170ffe311",
+    "claimcheck_card": {
+      "post": "https://zcashcommunitygrants.org/selection/",
+      "official_source": "https://zcashcommunitygrants.org/selection/",
+      "deadline_wat": "rolling",
+      "entry_eligible": "yes",
+      "payout_eligible": "committee vote",
+      "hidden_costs": "none to apply",
+      "prize_proof": "grant budget",
+      "verdict": "enter_now",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-03",
+    "verdict": "skip",
+    "flags": [
+      "closed",
+      "deadline_passed_2026_12_23"
+    ],
+    "redacted_hits": [],
+    "official_source": "https://forum.zcashcommunity.com/t/grant-application-shielded-quest-2026/58646",
+    "source": "https://forum.zcashcommunity.com/t/grant-application-shielded-quest-2026/58646",
+    "date": "2026-10-31",
+    "entry_eligible": "India focus",
+    "payout_eligible": "eligible participants",
+    "hidden_costs": "none stated",
+    "deadline": "2026-12-20",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "509f2bf2a6fef0d0",
+    "claimcheck_card": {
+      "post": "https://forum.zcashcommunity.com/t/grant-application-shielded-quest-2026/58646",
+      "official_source": "https://forum.zcashcommunity.com/t/grant-application-shielded-quest-2026/58646",
+      "deadline_wat": "2026-12-20",
+      "entry_eligible": "India focus",
+      "payout_eligible": "eligible participants",
+      "hidden_costs": "none stated",
+      "prize_proof": "$500 pool",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-04",
+    "verdict": "skip",
+    "flags": [
+      "closed",
+      "kyc",
+      "deadline_passed_2026_12_23"
+    ],
+    "redacted_hits": [],
+    "official_source": "https://forum.zcashcommunity.com/t/q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-review-period/59298",
+    "source": "https://forum.zcashcommunity.com/t/q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-review-period/59298",
+    "date": "2026-11-30",
+    "entry_eligible": "closed",
+    "payout_eligible": "vote only",
+    "hidden_costs": "none",
+    "deadline": "2026-11-13 submissions",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "5f0c5bf2abedb63f",
+    "claimcheck_card": {
+      "post": "https://forum.zcashcommunity.com/t/q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-review-period/59298",
+      "official_source": "https://forum.zcashcommunity.com/t/q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-review-period/59298",
+      "deadline_wat": "2026-11-13 submissions",
+      "entry_eligible": "closed",
+      "payout_eligible": "vote only",
+      "hidden_costs": "none",
+      "prize_proof": "retroactive grants",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-05",
+    "verdict": "skip",
+    "flags": [
+      "viewing_key_request"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://www.testnetly.com/p/zcash-crosslink/crosslink-incentivized-feature-net",
+    "date": "2026-10-03",
+    "entry_eligible": "testnet users",
+    "payout_eligible": "taxable, process unpublished",
+    "hidden_costs": "separate wallet needed",
+    "deadline": "not announced",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "1ab0645614deb00b",
+    "claimcheck_card": {
+      "post": "https://www.testnetly.com/p/zcash-crosslink/crosslink-incentivized-feature-net",
+      "official_source": null,
+      "deadline_wat": "not announced",
+      "entry_eligible": "testnet users",
+      "payout_eligible": "taxable, process unpublished",
+      "hidden_costs": "separate wallet needed",
+      "prize_proof": "500 ZEC total seasons",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-06",
+    "verdict": "skip",
+    "flags": [
+      "seed_request"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://zecwallet.at/zcash-scams/",
+    "date": "2026-08-08",
+    "entry_eligible": "no",
+    "payout_eligible": "no",
+    "hidden_costs": "seed theft",
+    "deadline": "none",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "7d978a50a251e1b9",
+    "claimcheck_card": {
+      "post": "https://zecwallet.at/zcash-scams/",
+      "official_source": null,
+      "deadline_wat": "none",
+      "entry_eligible": "no",
+      "payout_eligible": "no",
+      "hidden_costs": "seed theft",
+      "prize_proof": "none",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-07",
+    "verdict": "skip",
+    "flags": [
+      "seed_request"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://zecwallet.at/zcash-scams/",
+    "date": "2025-10-29",
+    "entry_eligible": "no",
+    "payout_eligible": "no",
+    "hidden_costs": "seed theft",
+    "deadline": "none",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "43cc48515ede5c52",
+    "claimcheck_card": {
+      "post": "https://zecwallet.at/zcash-scams/",
+      "official_source": null,
+      "deadline_wat": "none",
+      "entry_eligible": "no",
+      "payout_eligible": "no",
+      "hidden_costs": "seed theft",
+      "prize_proof": "none",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-08",
+    "verdict": "skip",
+    "flags": [
+      "send_to_receive"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://zecwallet.at/zcash-scams/",
+    "date": "2026-10-24",
+    "entry_eligible": "no",
+    "payout_eligible": "no",
+    "hidden_costs": "send to receive",
+    "deadline": "none",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "a3193df46822ac7e",
+    "claimcheck_card": {
+      "post": "https://zecwallet.at/zcash-scams/",
+      "official_source": null,
+      "deadline_wat": "none",
+      "entry_eligible": "no",
+      "payout_eligible": "no",
+      "hidden_costs": "send to receive",
+      "prize_proof": "fake",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-09",
+    "verdict": "skip",
+    "flags": [
+      "viewing_key_request"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://zecwallet.at/zcash-scams/",
+    "date": "2026-08-01",
+    "entry_eligible": "no",
+    "payout_eligible": "no",
+    "hidden_costs": "privacy loss",
+    "deadline": "none",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "d02212efe43c3bf4",
+    "claimcheck_card": {
+      "post": "https://zecwallet.at/zcash-scams/",
+      "official_source": null,
+      "deadline_wat": "none",
+      "entry_eligible": "no",
+      "payout_eligible": "no",
+      "hidden_costs": "privacy loss",
+      "prize_proof": "none",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-10",
+    "verdict": "skip",
+    "flags": [
+      "closed",
+      "geo_restricted",
+      "deadline_passed_2026_12_23"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://buildz.cash/",
+    "date": "2026-12-14",
+    "entry_eligible": "Kazakhstan only",
+    "payout_eligible": "Kazakhstan",
+    "hidden_costs": "none, free",
+    "deadline": "2026-12-20 23:59 UTC+5",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "683121f52bb2bdfa",
+    "claimcheck_card": {
+      "post": "https://buildz.cash/",
+      "official_source": null,
+      "deadline_wat": "2026-12-20 23:59 UTC+5",
+      "entry_eligible": "Kazakhstan only",
+      "payout_eligible": "Kazakhstan",
+      "hidden_costs": "none, free",
+      "prize_proof": "$4000 to $5750 conflicting totals",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-11",
+    "verdict": "skip",
+    "flags": [
+      "deadline_passed_2026_12_23"
+    ],
+    "redacted_hits": [],
+    "official_source": "https://forum.zcashcommunity.com/t/challenge-start-a-zcash-business-this-weekend/60310",
+    "source": "https://forum.zcashcommunity.com/t/challenge-start-a-zcash-business-this-weekend/60310",
+    "date": "2026-12-19",
+    "entry_eligible": "hackathon entrants",
+    "payout_eligible": "winners",
+    "hidden_costs": "build cost time",
+    "deadline": "2026-12-20",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "5a5126191e479eb7",
+    "claimcheck_card": {
+      "post": "https://forum.zcashcommunity.com/t/challenge-start-a-zcash-business-this-weekend/60310",
+      "official_source": "https://forum.zcashcommunity.com/t/challenge-start-a-zcash-business-this-weekend/60310",
+      "deadline_wat": "2026-12-20",
+      "entry_eligible": "hackathon entrants",
+      "payout_eligible": "winners",
+      "hidden_costs": "build cost time",
+      "prize_proof": "$700 ZEC places",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-12",
+    "verdict": "enter_now",
+    "flags": [],
+    "redacted_hits": [],
+    "official_source": "https://hackathon.zechub.wiki/",
+    "source": "https://hackathon.zechub.wiki/",
+    "date": "2026-07-24",
+    "entry_eligible": "closed",
+    "payout_eligible": "winners",
+    "hidden_costs": "demo time",
+    "deadline": "October 2",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "e9b10ba412a57f38",
+    "claimcheck_card": {
+      "post": "https://hackathon.zechub.wiki/",
+      "official_source": "https://hackathon.zechub.wiki/",
+      "deadline_wat": "October 2",
+      "entry_eligible": "closed",
+      "payout_eligible": "winners",
+      "hidden_costs": "demo time",
+      "prize_proof": "100 ZEC",
+      "verdict": "enter_now",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-13",
+    "verdict": "skip",
+    "flags": [
+      "closed",
+      "deadline_passed_2026_12_23"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://zechub-wiki-workspace.vercel.app/hackathon",
+    "date": "2026-07-24",
+    "entry_eligible": "closed",
+    "payout_eligible": "winners",
+    "hidden_costs": "none",
+    "deadline": "2026-07-24",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "f5e9f70d22dd9cb5",
+    "claimcheck_card": {
+      "post": "https://zechub-wiki-workspace.vercel.app/hackathon",
+      "official_source": null,
+      "deadline_wat": "2026-07-24",
+      "entry_eligible": "closed",
+      "payout_eligible": "winners",
+      "hidden_costs": "none",
+      "prize_proof": "25 ZEC",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-14",
+    "verdict": "skip",
+    "flags": [
+      "deadline_passed_2026_12_23"
+    ],
+    "redacted_hits": [],
+    "official_source": "https://forum.zcashcommunity.com/t/zcash-india-2026/54762/23",
+    "source": "https://forum.zcashcommunity.com/t/zcash-india-2026/54762/23",
+    "date": "2026-11-17",
+    "entry_eligible": "India community",
+    "payout_eligible": "winners paid claim link",
+    "hidden_costs": "none",
+    "deadline": "2026-11-27",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "19360bb38d992aa9",
+    "claimcheck_card": {
+      "post": "https://forum.zcashcommunity.com/t/zcash-india-2026/54762/23",
+      "official_source": "https://forum.zcashcommunity.com/t/zcash-india-2026/54762/23",
+      "deadline_wat": "2026-11-27",
+      "entry_eligible": "India community",
+      "payout_eligible": "winners paid claim link",
+      "hidden_costs": "none",
+      "prize_proof": "$250",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-15",
+    "verdict": "skip",
+    "flags": [
+      "deadline_passed_2026_12_23"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://www.zgrantshub.com/zechub/proposals/198",
+    "date": "2026-11-30",
+    "entry_eligible": "Nigeria relevant",
+    "payout_eligible": "winners",
+    "hidden_costs": "conversion fees possible",
+    "deadline": "2026-12-11",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "400fb930962578f3",
+    "claimcheck_card": {
+      "post": "https://www.zgrantshub.com/zechub/proposals/198",
+      "official_source": null,
+      "deadline_wat": "2026-12-11",
+      "entry_eligible": "Nigeria relevant",
+      "payout_eligible": "winners",
+      "hidden_costs": "conversion fees possible",
+      "prize_proof": "$500",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-16",
+    "verdict": "skip",
+    "flags": [
+      "deadline_passed_2026_12_23"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://www.kucoin.com/news/community/ZEC/6afc3b309278e40007d85ac5",
+    "date": "2026-11-17",
+    "entry_eligible": "candidates closed",
+    "payout_eligible": "elected seats",
+    "hidden_costs": "none",
+    "deadline": "2026-11-30",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "86c662c6c1a56736",
+    "claimcheck_card": {
+      "post": "https://www.kucoin.com/news/community/ZEC/6afc3b309278e40007d85ac5",
+      "official_source": null,
+      "deadline_wat": "2026-11-30",
+      "entry_eligible": "candidates closed",
+      "payout_eligible": "elected seats",
+      "hidden_costs": "none",
+      "prize_proof": "committee seats",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-17",
+    "verdict": "watch",
+    "flags": [],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://zechub.substack.com/p/zcash-ecosystem-digest-december-20th",
+    "date": "2026-12-20",
+    "entry_eligible": "coinholders vote",
+    "payout_eligible": "proposals",
+    "hidden_costs": "ZEC holding to vote",
+    "deadline": "2026-12-29",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "1c744a6bf365f033",
+    "claimcheck_card": {
+      "post": "https://zechub.substack.com/p/zcash-ecosystem-digest-december-20th",
+      "official_source": null,
+      "deadline_wat": "2026-12-29",
+      "entry_eligible": "coinholders vote",
+      "payout_eligible": "proposals",
+      "hidden_costs": "ZEC holding to vote",
+      "prize_proof": "retroactive pool",
+      "verdict": "watch",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-18",
+    "verdict": "watch",
+    "flags": [
+      "geo_restricted"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://openzcash.org/communities",
+    "date": "2026-11-30",
+    "entry_eligible": "Nigeria community",
+    "payout_eligible": "grantee",
+    "hidden_costs": "none",
+    "deadline": "ongoing",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "c542bf84381f2a7f",
+    "claimcheck_card": {
+      "post": "https://openzcash.org/communities",
+      "official_source": null,
+      "deadline_wat": "ongoing",
+      "entry_eligible": "Nigeria community",
+      "payout_eligible": "grantee",
+      "hidden_costs": "none",
+      "prize_proof": "$5300 milestone",
+      "verdict": "watch",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-19",
+    "verdict": "watch",
+    "flags": [
+      "geo_restricted"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://openzcash.org/zcg/disbursements?sheet=grants_disbursed",
+    "date": "2026-12-15",
+    "entry_eligible": "Ghana community",
+    "payout_eligible": "grantee",
+    "hidden_costs": "none",
+    "deadline": "2026-12-31",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "acda98703c673486",
+    "claimcheck_card": {
+      "post": "https://openzcash.org/zcg/disbursements?sheet=grants_disbursed",
+      "official_source": null,
+      "deadline_wat": "2026-12-31",
+      "entry_eligible": "Ghana community",
+      "payout_eligible": "grantee",
+      "hidden_costs": "none",
+      "prize_proof": "$4200",
+      "verdict": "watch",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-20",
+    "verdict": "enter_now",
+    "flags": [
+      "geo_restricted"
+    ],
+    "redacted_hits": [],
+    "official_source": "https://forum.zcashcommunity.com/t/gleyo-month-2-update-regional-chapter-adoption-confluence-2-0-direct-zec-to-naira-off-ramping/60022",
+    "source": "https://forum.zcashcommunity.com/t/gleyo-month-2-update-regional-chapter-adoption-confluence-2-0-direct-zec-to-naira-off-ramping/60022",
+    "date": "2026-12-09",
+    "entry_eligible": "Nigeria members",
+    "payout_eligible": "quests possible",
+    "hidden_costs": "Pro $110 after free month for communities",
+    "deadline": "December sprint",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "26e751790d32a145",
+    "claimcheck_card": {
+      "post": "https://forum.zcashcommunity.com/t/gleyo-month-2-update-regional-chapter-adoption-confluence-2-0-direct-zec-to-naira-off-ramping/60022",
+      "official_source": "https://forum.zcashcommunity.com/t/gleyo-month-2-update-regional-chapter-adoption-confluence-2-0-direct-zec-to-naira-off-ramping/60022",
+      "deadline_wat": "December sprint",
+      "entry_eligible": "Nigeria members",
+      "payout_eligible": "quests possible",
+      "hidden_costs": "Pro $110 after free month for communities",
+      "prize_proof": "quests",
+      "verdict": "enter_now",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-21",
+    "verdict": "enter_now",
+    "flags": [],
+    "redacted_hits": [],
+    "official_source": "https://forum.zcashcommunity.com/t/zechub-2026/53686/43",
+    "source": "https://forum.zcashcommunity.com/t/zechub-2026/53686/43",
+    "date": "2026-06-22",
+    "entry_eligible": "yes",
+    "payout_eligible": "task dependent",
+    "hidden_costs": "none stated",
+    "deadline": "rolling tasks",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "1f49ff5f639782fb",
+    "claimcheck_card": {
+      "post": "https://forum.zcashcommunity.com/t/zechub-2026/53686/43",
+      "official_source": "https://forum.zcashcommunity.com/t/zechub-2026/53686/43",
+      "deadline_wat": "rolling tasks",
+      "entry_eligible": "yes",
+      "payout_eligible": "task dependent",
+      "hidden_costs": "none stated",
+      "prize_proof": "ZEC tasks",
+      "verdict": "enter_now",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-22",
+    "verdict": "watch",
+    "flags": [],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://@github.com/apeirs",
+    "date": "2026-12-01",
+    "entry_eligible": "contributor",
+    "payout_eligible": "paid",
+    "hidden_costs": "none",
+    "deadline": "completed",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "363d19c08d161bb7",
+    "claimcheck_card": {
+      "post": "https://@github.com/apeirs",
+      "official_source": null,
+      "deadline_wat": "completed",
+      "entry_eligible": "contributor",
+      "payout_eligible": "paid",
+      "hidden_costs": "none",
+      "prize_proof": "0.042 ZEC",
+      "verdict": "watch",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-23",
+    "verdict": "skip",
+    "flags": [
+      "seed_request"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://airdropssignal.com/2026/12/21/how-to-spot-a-seed-phrase-request-in-an-airdrop-flow/",
+    "date": "2026-12-21",
+    "entry_eligible": "no",
+    "payout_eligible": "no",
+    "hidden_costs": "seed theft",
+    "deadline": "urgent claim",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "deaa915ad77b5626",
+    "claimcheck_card": {
+      "post": "https://airdropssignal.com/2026/12/21/how-to-spot-a-seed-phrase-request-in-an-airdrop-flow/",
+      "official_source": null,
+      "deadline_wat": "urgent claim",
+      "entry_eligible": "no",
+      "payout_eligible": "no",
+      "hidden_costs": "seed theft",
+      "prize_proof": "fake",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-24",
+    "verdict": "skip",
+    "flags": [
+      "send_to_receive"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://www.chainpursuit.com/blog/crypto-giveaway-scams-and-fake-airdrops/",
+    "date": "2026-12-21",
+    "entry_eligible": "no",
+    "payout_eligible": "no",
+    "hidden_costs": "send to receive",
+    "deadline": "promotion window",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "673b4d7a51a4a418",
+    "claimcheck_card": {
+      "post": "https://www.chainpursuit.com/blog/crypto-giveaway-scams-and-fake-airdrops/",
+      "official_source": null,
+      "deadline_wat": "promotion window",
+      "entry_eligible": "no",
+      "payout_eligible": "no",
+      "hidden_costs": "send to receive",
+      "prize_proof": "fake",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-25",
+    "verdict": "skip",
+    "flags": [
+      "seed_request"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://bip39.com/coins/zcash",
+    "date": "2026-12-20",
+    "entry_eligible": "no",
+    "payout_eligible": "no",
+    "hidden_costs": "seed theft",
+    "deadline": "none",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "2e98aeb2620d993f",
+    "claimcheck_card": {
+      "post": "https://bip39.com/coins/zcash",
+      "official_source": null,
+      "deadline_wat": "none",
+      "entry_eligible": "no",
+      "payout_eligible": "no",
+      "hidden_costs": "seed theft",
+      "prize_proof": "none",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-26",
+    "verdict": "cant_verify",
+    "flags": [
+      "insufficient"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://web3grant.com/grants/zcash-community-grants",
+    "date": "2026-10-01",
+    "entry_eligible": "yes",
+    "payout_eligible": "committee",
+    "hidden_costs": "none",
+    "deadline": "rolling",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "ba84b24ebcd9532b",
+    "claimcheck_card": {
+      "post": "https://web3grant.com/grants/zcash-community-grants",
+      "official_source": null,
+      "deadline_wat": "rolling",
+      "entry_eligible": "yes",
+      "payout_eligible": "committee",
+      "hidden_costs": "none",
+      "prize_proof": "varies",
+      "verdict": "cant_verify",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-27",
+    "verdict": "cant_verify",
+    "flags": [
+      "insufficient"
+    ],
+    "redacted_hits": [],
+    "official_source": null,
+    "source": "https://startupfunds.in/funding/zcash-community-grants",
+    "date": "2026-12-17",
+    "entry_eligible": "India framing misleading",
+    "payout_eligible": "committee",
+    "hidden_costs": "none",
+    "deadline": "rolling",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "4fd5a1920c0c2fd4",
+    "claimcheck_card": {
+      "post": "https://startupfunds.in/funding/zcash-community-grants",
+      "official_source": null,
+      "deadline_wat": "rolling",
+      "entry_eligible": "India framing misleading",
+      "payout_eligible": "committee",
+      "hidden_costs": "none",
+      "prize_proof": "varies",
+      "verdict": "cant_verify",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-28",
+    "verdict": "enter_now",
+    "flags": [],
+    "redacted_hits": [],
+    "official_source": "https://forum.zcashcommunity.com/t/grant-application-shielded-zcash-on-trezor-safe-7-with-post-quantum-bonsai-addresses/60070",
+    "source": "https://forum.zcashcommunity.com/t/grant-application-shielded-zcash-on-trezor-safe-7-with-post-quantum-bonsai-addresses/60070",
+    "date": "2026-12-14",
+    "entry_eligible": "applicant team",
+    "payout_eligible": "committee",
+    "hidden_costs": "audit budgeted",
+    "deadline": "review",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "30a61c046097399f",
+    "claimcheck_card": {
+      "post": "https://forum.zcashcommunity.com/t/grant-application-shielded-zcash-on-trezor-safe-7-with-post-quantum-bonsai-addresses/60070",
+      "official_source": "https://forum.zcashcommunity.com/t/grant-application-shielded-zcash-on-trezor-safe-7-with-post-quantum-bonsai-addresses/60070",
+      "deadline_wat": "review",
+      "entry_eligible": "applicant team",
+      "payout_eligible": "committee",
+      "hidden_costs": "audit budgeted",
+      "prize_proof": "$258000 request",
+      "verdict": "enter_now",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-29",
+    "verdict": "skip",
+    "flags": [
+      "deadline_passed_2026_12_23"
+    ],
+    "redacted_hits": [],
+    "official_source": "https://forum.zcashcommunity.com/t/grant-application-free-society-hack-mumbai-zcash-hack-to-dark-during-devcon-8-mumbai/57135/22",
+    "source": "https://forum.zcashcommunity.com/t/grant-application-free-society-hack-mumbai-zcash-hack-to-dark-during-devcon-8-mumbai/57135/22",
+    "date": "2026-11-01",
+    "entry_eligible": "Mumbai seats",
+    "payout_eligible": "winners",
+    "hidden_costs": "travel in person",
+    "deadline": "2026-12-11 paid",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "d436dd51e807756b",
+    "claimcheck_card": {
+      "post": "https://forum.zcashcommunity.com/t/grant-application-free-society-hack-mumbai-zcash-hack-to-dark-during-devcon-8-mumbai/57135/22",
+      "official_source": "https://forum.zcashcommunity.com/t/grant-application-free-society-hack-mumbai-zcash-hack-to-dark-during-devcon-8-mumbai/57135/22",
+      "deadline_wat": "2026-12-11 paid",
+      "entry_eligible": "Mumbai seats",
+      "payout_eligible": "winners",
+      "hidden_costs": "travel in person",
+      "prize_proof": "$2300",
+      "verdict": "skip",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  },
+  {
+    "id": "SC-30",
+    "verdict": "enter_now",
+    "flags": [
+      "geo_restricted"
+    ],
+    "redacted_hits": [],
+    "official_source": "https://zechub.wiki/zcash-global-ambassadors",
+    "source": "https://zechub.wiki/zcash-global-ambassadors",
+    "date": "2026-12-21",
+    "entry_eligible": "Africa community",
+    "payout_eligible": "ambassador program",
+    "hidden_costs": "none",
+    "deadline": "ongoing",
+    "never_claim": "Never certifies a person, wallet or transaction as private. Dated evidence only.",
+    "logging": "Secret-like strings redacted before storage. Minimal aggregate logs only.",
+    "evidence_hash": "5de012e4a5126643",
+    "claimcheck_card": {
+      "post": "https://zechub.wiki/zcash-global-ambassadors",
+      "official_source": "https://zechub.wiki/zcash-global-ambassadors",
+      "deadline_wat": "ongoing",
+      "entry_eligible": "Africa community",
+      "payout_eligible": "ambassador program",
+      "hidden_costs": "none",
+      "prize_proof": "community support",
+      "verdict": "enter_now",
+      "next_step": "Recheck official source before acting",
+      "hard_stops": [
+        "fee",
+        "deposit",
+        "stake",
+        "KYC or ID",
+        "seed phrase",
+        "main wallet"
+      ],
+      "never_claim": "Never say safe or guaranteed. Cite sources, date every check.",
+      "checked_at": 1798014675
+    }
+  }
+]
